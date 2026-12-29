@@ -204,6 +204,12 @@
   font-size: 0.9rem;
   transition: border-color 150ms ease, box-shadow 150ms ease;
 }
+.sg-input.pl-10 {
+  padding-left: 2.75rem;
+}
+.sg-input.pr-10 {
+  padding-right: 2.75rem;
+}
 .sg-input::placeholder {
   color: #64748b;
 }
